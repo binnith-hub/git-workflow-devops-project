@@ -1,3 +1,3 @@
 # Conflict Demo
 
-Environment: staging
+Environment: production
